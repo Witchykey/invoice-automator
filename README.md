@@ -1,0 +1,1 @@
+# Minimal Invoice Automator\nSee CLI usage in src/automator/cli.py\n

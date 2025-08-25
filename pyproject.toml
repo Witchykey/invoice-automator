@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-automator"
+version = "0.1.0"
+description = "Minimal watcher + OCR + parser + CSV sink"
+requires-python = ">=3.10"
+dependencies = ["watchdog","pymupdf","pillow","pytesseract","typer","loguru"]
+[project.scripts]
+invoice-automator = "automator.cli:app"

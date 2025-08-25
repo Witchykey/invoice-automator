@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: invoice-automator
+Version: 0.1.0
+Summary: Minimal watcher + OCR + parser + CSV sink
+Requires-Python: >=3.10
+Requires-Dist: watchdog
+Requires-Dist: pymupdf
+Requires-Dist: pillow
+Requires-Dist: pytesseract
+Requires-Dist: typer
+Requires-Dist: loguru

@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/automator/cli.py
+src/automator/ocr.py
+src/automator/parsers.py
+src/automator/pipeline.py
+src/automator/sinks.py
+src/invoice_automator.egg-info/PKG-INFO
+src/invoice_automator.egg-info/SOURCES.txt
+src/invoice_automator.egg-info/dependency_links.txt
+src/invoice_automator.egg-info/entry_points.txt
+src/invoice_automator.egg-info/requires.txt
+src/invoice_automator.egg-info/top_level.txt
